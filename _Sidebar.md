@@ -16,9 +16,12 @@
 - [Vaccination]()
 
 **Usage Guide**
-- [Compartment Models]()
-- [Contact Networks]()
-- [Individual Heterogeneity]()
+
+- [Constructing a model]()
+   - [Compartment Models]()
+   - [Contact Networks]()
+   - [Individual Heterogeneity]()
+- [Running simulations]()
 - [Stochastic Dynamics]()
 
 **Resources**
