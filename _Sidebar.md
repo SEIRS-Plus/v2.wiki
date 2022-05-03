@@ -1,6 +1,6 @@
 **Model Description**
 
-[Stochastic Network-based Infectious Disease Model]()
+[Stochastic network-based models of infectious disease]()
 - [Compartment Models]()
 - [Contact Networks]()
 - [Individual Heterogeneity]()
